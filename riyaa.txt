@@ -1,2 +1,7 @@
+<<<<<<< HEAD
 Hello!! 
   
+=======
+Hello!!"How are you" 
+
+>>>>>>> newBranch
